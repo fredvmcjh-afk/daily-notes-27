@@ -2425,7 +2425,7 @@ function masqueNode(dev, endpoint, name, network) {
     sni: ${随机SNI域名()}
     private-key: "${dev.privateKey}"
     public-key: "${dev.publicKey}"${v6}
-    ip: ${withMask(dev.addressV4, "/32")}
+    ip: ${dev.addressV4}
     congestion-controller: bbr
     ip-stack:
       mode: auto
